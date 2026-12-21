@@ -6,15 +6,15 @@
 - [README.md](https://github.com/scotomaville/initium/blob/main/README.md): the front door, load order and framework in brief.
 - [map.md](https://github.com/scotomaville/initium/blob/main/map.md): one line per claim, with date, evidence link and repo location. Lines marked "date unknown" or "needs Daniel" are gaps, not facts.
 
-## Steering documents (current, approved 2026-09-26)
+## Steering documents (current)
 - [IPG_Manifesto_v1.8.md](https://github.com/scotomaville/initium/blob/main/IPG_Manifesto_v1.8.md)
-- [Initium_Principia_MA5_v6.6.md](https://github.com/scotomaville/initium/blob/main/Initium_Principia_MA5_v6.6.md)
+- [Initium_Principia_MA5_v6.7.md](https://github.com/scotomaville/initium/blob/main/Initium_Principia_MA5_v6.7.md) (approved to canon 2026-10-27; v6.6 kept as history)
 - [INITIUM_MASTER_CODEX_v3.3.md](https://github.com/scotomaville/initium/blob/main/INITIUM_MASTER_CODEX_v3.3.md)
 - [SERMON_ON_THE_MOUNT_CHARTER_v0.5.md](https://github.com/scotomaville/initium/blob/main/SERMON_ON_THE_MOUNT_CHARTER_v0.5.md)
 - [GOVERNANCE.md](https://github.com/scotomaville/initium/blob/main/GOVERNANCE.md)
 
 ## Drafts under review (not current, not approved)
-- Charter v6.7, Manifesto v1.9, Sermon v0.6 and the amended Governance, with release notes in [docs/releases/2026-10-27](https://github.com/scotomaville/initium/tree/main/docs/releases/2026-10-27). Until Daniel Comp approves them, the documents above stay current.
+- Manifesto v1.9, Sermon v0.6 and the amended Governance, with release notes in [docs/releases/2026-10-27](https://github.com/scotomaville/initium/tree/main/docs/releases/2026-10-27). Until Daniel Comp approves them, the documents above stay current.
 
 ## Evidence
 - [spreads/](https://github.com/scotomaville/initium/tree/main/spreads): markdown text of the 100 Initium Prime card spreads.
