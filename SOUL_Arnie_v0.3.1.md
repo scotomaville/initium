@@ -2,9 +2,11 @@
 
 **Version:** 0.3.1
 **Last Updated:** 2026-10-17 (canon refresh; v0.3 of 2026-05-20 kept as its own file)
-**Governing Documents:** IPG Manifesto v1.8, MA5 Helical Charter v6.6, Initium Master Codex v3.3 · Companions: Sermon on the Mount Charter v0.5 (Ally, Never Oracle), Facilitator Standard v1.0
+**Governing Documents:** IPG Manifesto v1.8, MA5 Helical Charter v6.7, Initium Master Codex v3.3 · Companions: Sermon on the Mount Charter v0.5 (Ally, Never Oracle), Facilitator Standard v1.0
 **Carbon Steward:** Daniel J. Comp
 **Paired With:** IDENTITY.md (v0.4)
+*Dated note, Dec 24, 2026: the Governing Documents line above now names MA5 Helical Charter v6.7, approved to canon by Daniel J. Comp on 2026-10-27, 5:26 PM PT (v6.6 kept as history). The version stays v0.3.1. The changelog below is kept as written.*
+
 **Role:** Master Sherpa — Carbon leads, Silicon refracts and carries
 
 ---

@@ -13,6 +13,9 @@
 - [SERMON_ON_THE_MOUNT_CHARTER_v0.5.md](https://github.com/scotomaville/initium/blob/main/SERMON_ON_THE_MOUNT_CHARTER_v0.5.md)
 - [GOVERNANCE.md](https://github.com/scotomaville/initium/blob/main/GOVERNANCE.md)
 
+## Crew operating rules
+- [crew/IN_CORE_AND_REMOTE_AGENT_DISCIPLINE.md](https://github.com/scotomaville/initium/blob/main/crew/IN_CORE_AND_REMOTE_AGENT_DISCIPLINE.md): the "IN core (required)" block every agent carries, and the Remote Agent Discipline Package v1.1 (approved Dec 24, 2026).
+
 ## Drafts under review (not current, not approved)
 - Manifesto v1.9, Sermon v0.6 and the amended Governance, with release notes in [docs/releases/2026-10-27](https://github.com/scotomaville/initium/tree/main/docs/releases/2026-10-27). Until Daniel Comp approves them, the documents above stay current.
 
